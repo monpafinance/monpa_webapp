@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
@@ -17,7 +17,7 @@
     "aos": "^2.3.4",
     "framer-motion": "^12.5.0",
     "gsap": "^3.12.7",
-    "next": "15.1.6",
+    "next": "15.1.11",
     "react": "^19.0.0",
     "react-animation-on-scroll": "^5.1.0",
     "react-dom": "^19.0.0",
